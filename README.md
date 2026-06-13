@@ -1,1 +1,1 @@
-# Bookstore-Inventory-Management-System-Final-Lab-
+# Bookstore Inventory Management System
